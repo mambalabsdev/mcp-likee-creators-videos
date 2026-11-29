@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-likee-creators-videos": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-likee-creators-videos"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
