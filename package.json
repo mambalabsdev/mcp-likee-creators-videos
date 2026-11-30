@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-likee-creators-videos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Likee Creator Profiles and Videos: Likee creators, their public videos, and popular creators by country.",
   "type": "module",
   "bin": {
