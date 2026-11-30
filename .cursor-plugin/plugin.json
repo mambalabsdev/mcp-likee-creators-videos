@@ -1,7 +1,7 @@
 {
   "name": "mcp-likee-creators-videos",
   "displayName": "Likee Creator Profiles and Videos",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Likee Creator Profiles and Videos: Likee creators, their public videos, and popular creators by country.",
   "author": {
     "name": "Mamba Labs",
