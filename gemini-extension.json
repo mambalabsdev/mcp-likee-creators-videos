@@ -1,0 +1,25 @@
+{
+  "name": "mcp-likee-creators-videos",
+  "version": "1.0.3",
+  "description": "MCP server for Likee Creator Profiles and Videos: Likee creators, their public videos, and popular creators by country.",
+  "mcpServers": {
+    "mcp-likee-creators-videos": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-likee-creators-videos"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
