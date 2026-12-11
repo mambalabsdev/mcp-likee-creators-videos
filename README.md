@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Likee Creator Profiles and Videos actor on Apif
 
 ## What it does
 
-Takes Likee IDs, likee.video links, or country codes and returns one row per creator with followers, likes, and social handles, with optional public videos per creator, and can list Likee's popular creators for a country.
+Takes Likee IDs, likee.video links, or country codes and returns one row per creator with followers, likes, social handles, and likes per follower, with optional public videos per creator and each video's engagement rate, and can list Likee's popular creators for a country.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

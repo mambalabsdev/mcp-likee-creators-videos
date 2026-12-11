@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Likee creators and videos",
     description:
-      "Read public Likee data. For each Likee ID or likee.video link: nickname, followers, following, total likes, level, verified label, bio, and linked social handles, with optional public videos (caption, hashtags, post time, plays, likes, comments, shares). Also lists Likee's popular creators for a country code.",
+      "Read public Likee data. For each Likee ID or likee.video link: nickname, followers, following, total likes, level, verified label, bio, linked social handles, and likes_per_follower, with optional public videos (caption, hashtags, post time, plays, likes, comments, shares, engagement_rate_pct). Also lists Likee's popular creators for a country code.",
     annotations: {
       title: "Get Likee creators and videos",
       readOnlyHint: true,
