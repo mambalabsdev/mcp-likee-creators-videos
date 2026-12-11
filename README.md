@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Likee Creator Profiles and Videos actor on Apify. Likee creators, videos, and top creators by country as rows.
 
+![Likee Creator Profiles and Videos output sample](docs/screenshots/likee-creators-videos.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
